@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileLinks = document.querySelectorAll('.mobile-link, .mobile-btn');
 
     const toggleMobileNav = () => {
-        mobileToggle.classList.toggle('active');
+        // mobileToggle.classList.toggle('active');
         mobileOverlay.classList.toggle('active');
         document.body.classList.toggle('no-scroll');
     };
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const updateActiveLink = () => {
         let currentSectionId = 'hero';
-        
+
         sections.forEach(section => {
             const sectionTop = section.offsetTop;
             const sectionHeight = section.offsetHeight;
@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 4. Scroll Reveal Animation
     const revealElements = document.querySelectorAll('.reveal-on-scroll');
-    
+
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -184,7 +184,7 @@ document.addEventListener('DOMContentLoaded', () => {
         resForm.reset();
         // Reset date to tomorrow again
         document.getElementById('res-date').value = tomorrowString;
-        
+
         successPanel.classList.add('hidden');
         resForm.classList.remove('hidden');
     });
@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     newsletterForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        
+
         const input = newsletterForm.querySelector('input');
         input.disabled = true;
         newsletterForm.querySelector('button').disabled = true;
@@ -203,7 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => {
             newsletterToast.classList.remove('hidden');
             newsletterToast.style.opacity = '1';
-            
+
             setTimeout(() => {
                 newsletterToast.style.opacity = '0';
                 setTimeout(() => {
